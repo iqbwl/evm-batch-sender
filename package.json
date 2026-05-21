@@ -1,0 +1,39 @@
+{
+  "name": "evm-batch-sender",
+  "version": "1.0.0",
+  "description": "Simple yet powerful tool to send multiple transactions in batch on EVM-compatible chains",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "evm-batch-sender": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "tsx src/cli/index.ts"
+  },
+  "keywords": [
+    "evm",
+    "batch",
+    "transfer",
+    "airdrop",
+    "web3",
+    "ethereum",
+    "bsc",
+    "polygon"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "ora": "^8.0.1",
+    "viem": "^2.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.5.0"
+  }
+}
